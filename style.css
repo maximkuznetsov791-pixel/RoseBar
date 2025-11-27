@@ -1,0 +1,668 @@
+body{
+    background-color:  #ffffff ;margin: 0;
+}
+header{
+    background-color: black;display: flex;justify-content: center;align-items: center;
+}
+.glav{
+    width: 100%;height: 150px;display: flex;justify-content: center;position: fixed;z-index: 100;top: 0;background-color: black;
+}
+a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;color: white; text-decoration: none;margin: 10px; font-size: 25px;
+}
+.shapka{
+    width: 700px;height: 150px; display: flex;align-items: center;
+}
+.logo{
+    width: 17%;height: 90px;display: flex;justify-content: center;align-items:center;border-right: 2px solid rgb(44, 43, 41);margin-right: 10px;
+}
+.rose{
+    width: 150px;height: 90px;
+}
+.knopki{
+    width: 85%;height: 90px;display: flex;justify-content: center;align-items: center;border-left: 2px solid rgb(44, 43, 41);
+}
+main{
+    background-color: white;
+}
+.sec1{
+    width: 100%;display: flex;flex-direction: column;align-items: center;
+}
+.restik{
+    font-size: 30px;margin-bottom: 0;
+}
+.text{
+    width: auto;height: auto;margin: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.content{
+    width: 95%;display: flex; flex-direction: column;align-items: center;background-color: rgb(22, 21, 21);border-radius: 30px;
+}
+.zag{
+    width: 98%; height: 25px;margin: 15px;display: flex;font-size: 25px;align-items: flex-end;
+}
+.slot1{
+    width: 20%;height: 25px;display: flex;
+}
+.slot1-1{
+    width: 78%;height: 25px;display: flex;justify-content: center;align-items: flex-end;color: white;
+}
+.slot1-2{
+    width: 22%;height: 25px;
+}
+.slot2{
+    width: 20%;height: 25px;
+}
+.slot3{
+    width: 20%;height: 25px;display: flex;justify-content: center;align-items: flex-end;color: white;
+}
+.slot4{
+    width: 20%;height: 25px;
+}
+.slot5{
+    width: 20%;height: 25px;
+}
+.sotrudniki{
+    width: 98%;display: flex;background-color: rgb(31, 29, 29);justify-content: space-between;border-radius: 30px;
+}
+.host{
+    width: 11.7%;height: 375px;margin: 16px;display: flex;align-items: flex-start;
+}
+.nag{
+    width: 200px;height: 375px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotonag{
+    width: 200px;height: 290px;
+}
+.nagfoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opisnag{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 85px;color: white;
+}
+.box1{
+    width: 195px;height: 50%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box2{
+    width: 195px;height: 50%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.povara{
+    width: 80.5%;margin: 16px;display: flex; flex-wrap: wrap;
+}
+.vika{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotovika{
+    width: 200px;height: 290px;
+}
+.vikafoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opisvika{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.shef{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotoshef{
+    width: 200px;height: 290px;
+}
+.sheffoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opisshef{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.leva{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotoleva{
+    width: 200px;height: 290px;
+}
+.levafoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opisleva{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.max{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotomax{
+    width: 200px;height: 290px;
+}
+.maxfoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opismax{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.kate{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotokate{
+    width: 200px;height: 290px;
+}
+.katefoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opiskate{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.sena{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotosena{
+    width: 200px;height: 290px;
+}
+.senafoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opissena{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.feda{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotofeda{
+    width: 200px;height: 290px;
+}
+.fedafoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opisfeda{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.lui{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotolui{
+    width: 200px;height: 290px;
+}
+.luifoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opislui{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.ainura{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotoainura{
+    width: 200px;height: 290px;
+}
+.ainurafoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opisainura{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.kosta{
+    width: 200px;height: 400px;display: flex;flex-direction: column;margin: 15px;
+}
+.fotokosta{
+    width: 200px;height: 290px;
+}
+.kostafoto{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 290px;border-top-left-radius: 15px;border-top-right-radius: 15px;
+}
+.opiskosta{
+    border: 2px solid rgb(255, 255, 255);width: 200px;height: 110px;color: white;
+}
+.box3{
+    width: 195px;height: 40%;font-size: 20px;background-color: rgb(44, 43, 41);padding-left: 5px;display: flex;justify-content: center;align-items: center;
+}
+.box4{
+    width: 195px;height: 60%;background-color: rgb(44, 43, 41);padding-left: 5px;
+}
+.sec2{
+    border: 1px solid black;width: 100%;display: flex;flex-direction: column;align-items: center;background-color: rgb(22, 21, 21);
+}
+.menu{
+    width:98%;height: 40px;display: flex;justify-content: center;align-items: center;font-size: 40px;margin-top: 15px;padding: 0;background-color: black;color: Gold;border-radius: 30px;
+}
+.spisok{
+    width: 90%; display: flex;flex-direction: column;align-items: flex-start;font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.holod{
+    width: auto;height: auto;font-size: 35px;font-family: Verdana, Geneva, Tahoma, sans-serif;color: Gold;
+}
+.block{
+    width: 100%;color: gold;border-radius: 30px;
+}
+.poloska1{
+    width: 100%;height: 100px;display: flex;align-items: center;justify-content: center;background-color: rgb(31, 29, 29);border-radius: 30px;margin: 5px;
+}
+.fotohol{
+    width: 3.5%;height: 60%;
+}
+.holod1{
+    width: 100%;height: 100%;border-radius: 25%;
+}
+.opishol{
+    width: 20.5%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end ;
+}
+.interval{
+    width: 70%; height: 30%;display: flex;align-items: flex-end;
+}
+.cenahol{
+    width: 4%; height: 60%;font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;padding: 0;margin: 0;display: flex;align-items:center;
+}
+.opishol2{
+    width: 14%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval2{
+    width: 76.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol3{
+    width: 6.5%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval3{
+    width: 84%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol4{
+    width: 6.8%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval4{
+    width: 84%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol5{
+    width: 7%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval5{
+    width: 83.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.hot{
+    width: auto;height: auto;font-size: 35px;font-family: Verdana, Geneva, Tahoma, sans-serif;color: Gold;
+}
+.opishol6{
+    width: 14.2%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval6{
+    width: 76%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol7{
+    width: 16.7%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval7{
+    width: 73.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol8{
+    width: 26.8%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval8{
+    width: 63.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol9{
+    width: 6%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval9{
+    width: 84%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol10{
+    width: 15.8%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval10{
+    width: 74%; height: 30%;display: flex;align-items: flex-end;
+}
+.alko{
+    width: auto;height: auto;font-size: 35px;font-family: Verdana, Geneva, Tahoma, sans-serif;color: Gold;
+}
+.opishol11{
+    width: 29%;height: 30%;font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval11{
+    width: 61%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol12{
+    width: 11.5%;height:50%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval12{
+    width: 78.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol13{
+    width: 17.5%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval13{
+    width: 72.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol14{
+    width: 12.5%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval14{
+    width: 77.5%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol15{
+    width: 14%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval15{
+    width: 76%; height: 30%;display: flex;align-items: flex-end;
+}
+.bezalko{
+    width: auto;height: auto;font-size: 35px;font-family: Verdana, Geneva, Tahoma, sans-serif;color: Gold;
+}
+.opishol16{
+    width: 17.3%;height: 30%;font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval16{
+    width: 73%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol17{
+    width: 11.3%;height:50%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval17{
+    width: 79%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol18{
+    width: 10.9%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval18{
+    width: 79.6%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol19{
+    width: 10.7%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval19{
+    width: 80%; height: 30%;display: flex;align-items: flex-end;
+}
+.opishol20{
+    width: 16.5%;height:60%; font-size: 25px;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 0;display: flex;align-items: center;justify-content:flex-end;
+}
+.interval20{
+    width: 74%; height: 30%;display: flex;align-items: flex-end;
+}
+.sec3{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+}
+.bronirovanie{
+    border: 1px solid black;
+    width: 500px;
+    height: 910px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+}
+.reg{
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+h1{
+    margin: 0;
+    margin-bottom: 10px;
+    padding: 0;
+}
+h3{
+    margin-bottom: 5;
+    padding: 0;
+    font-weight: normal;
+}
+.karta{
+    border-radius: 4px;
+    width: 402px;
+    height: 52px;
+    background-color: white;
+}
+.karta1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    width: 402px;
+    height: 52px;
+    background-color:rgba(242, 88, 48, .08);
+    border: 1px solid rgba(242, 88, 48, .25);
+    font-size: 16px;
+}
+.time{
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.karta2{
+    width: 402px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.sign{
+    width: 402px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.button{
+    width: 100%;
+    height: 100%;
+    font-size: 15px;
+    margin: 10px;
+}
+.fon{
+    width: 600px;
+    height: 1000px;
+    background-color: rgb(22, 21, 21);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+}
+.kontakt1{
+    width: 100%px;
+    height: 350px;
+    font-family: "Poiret One", Sans-serif;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(./Фотки/logo/cad3.jpg);
+    background-size: cover;
+    color: white;
+}
+.kontakt2{
+    width: 100%;
+    height: 100px;
+    display: flex;justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+.kontakt3{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.kontakt3-1{
+    width: 545px;
+    height: 365px;
+}
+.kontakt3-2{
+    width: 545px;
+    height: 365px;
+}
+.smaile{
+    width: 50px;
+    height: 50px;
+}
+.block1{
+    width: 100%;
+    height: 19.5%;
+    display: flex;
+    align-items: center;
+    font-family: "Poiret One", Sans-serif;
+    font-size: 18px;
+}
+.block1-1{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.block1-2{
+    margin-left: 5px;
+}
+footer{
+    width: 100%;
+    height: 300px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer{
+    width: 80%;
+    height: 95%;
+    display: flex;
+}
+.logo2{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rose2{
+    width: 300px;
+    height: 200px;
+}
+.text2{
+    width: 40%;
+    height: 100%;
+    color: white;
+    font-size: 18px;
+    font-family: "Poiret One", Sans-serif;
+    padding: 0;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    
+}
+p{
+    padding: 0;
+    margin: 5px;
+}
+.text3{
+    width: 40%;
+    height: 100%;
+}
+.text3-1{
+    width: 100%;
+    height: 25%;
+    color: white;
+    font-size: 22px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+span{
+    font-size: 16px;
+    margin-top: 5px;
+}
+.text3-2{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.email2{
+    width: 370px;
+    height: 50px;
+}
+.pod{
+    width: 120px;
+    height: 50px;
+}
+.text3-3{
+    width: 100%;
+    height: 10%;
+}
+.text3-4{
+    width: 100%;
+    height: 20%;
+    color: white;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.text3-4-1{
+    width: 500;
+    height: auto;
+}
+.pk{
+    font-size: 16px;
+    text-decoration: none;
+    color: gold;
+}
+.text3-5{
+    width: 100%;
+    height: 20%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
